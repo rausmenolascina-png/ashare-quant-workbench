@@ -1,0 +1,28 @@
+# Python & virtual environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# Runtime databases, API keys/settings, personal watchlists & notes
+data/
+reports/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.log
+.env
+.env.*
+
+# Local macOS bundle & scratch test scripts
+热度验证工作台.app/
+probe.py
+probe2.py
+.DS_Store
+Thumbs.db

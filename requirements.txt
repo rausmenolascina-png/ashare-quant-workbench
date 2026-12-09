@@ -1,0 +1,9 @@
+flask>=3.0.0
+pandas>=2.0.0
+numpy>=1.26.0
+akshare>=1.16.0
+requests>=2.31.0
+urllib3>=2.0.0
+openpyxl>=3.1.0
+lxml>=5.0.0
+apscheduler>=3.10.4
