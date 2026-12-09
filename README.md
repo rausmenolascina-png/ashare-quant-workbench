@@ -24,6 +24,25 @@
 
 ---
 
+## 界面预览
+
+### 1. 上证多周期裁判台（反转预警 + 情绪温度计 + 每日买卖建议）
+![上证多周期裁判台](docs/screenshots/01_sse_referee.png)
+
+### 2. 8 周期全景状态与交互 K 线 / 双参数 MACD
+![8周期矩阵与K线双MACD](docs/screenshots/02_sse_kline.png)
+
+### 3. 选股雷达（宏观状态机 + 电风扇识别 + 主线漏斗）
+![选股雷达](docs/screenshots/03_radar.png)
+
+### 4. 个股买入决策驾驶舱（A/H 全市场检索 + 分歧买点）
+![买入决策](docs/screenshots/04_decision.png)
+
+### 5. 历史量化回测与双 MACD 参数高原校准
+![历史回测与参数校准](docs/screenshots/05_backtest.png)
+
+---
+
 ## 快速启动
 
 ### 1. 准备环境
